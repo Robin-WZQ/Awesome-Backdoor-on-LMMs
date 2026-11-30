@@ -252,6 +252,8 @@ Multimodal Models: A Survey</strong></p>
 | 2026.05 | ATAAT: Adaptive Threat-Aware Adversarial Tuning Framework against Backdoor Attacks on Vision-Language-Action Models | Findings of ACL'26 | [link](https://aclanthology.org/2026.findings-acl.1077/) | - |
 | 2026.07 | !Imperio, smolVLA: The Implications of Data Poisoning on Open Source Robotics | KI'26 | [link](https://arxiv.org/abs/2607.04146) | [code](https://github.com/StefanBuhler/ImperioVLAPoisoning) |
 | 2026.11 | When Backdoors Can Be Switched Off: Suppression-Aware Backdoor Attacks on Vision-Language-Action Models | arXiv | [link](https://arxiv.org/abs/2611.19774) | - |
+| 2026.11 | Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1% Poisoning | arXiv | [link](https://arxiv.org/abs/2611.32304) | [code](https://github.com/vla-attack/Sparse_Poison_Strong_Hijack) |
+| 2026.11 | FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips | arXiv | [link](https://arxiv.org/abs/2611.33810) | - |
 
 - GUI Agents
   
@@ -279,6 +281,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.07 | TrustVLA: Mechanism-Guided Inference-Time Defense Against Vision-Language-Action Backdoors | arXiv | [link](https://arxiv.org/abs/2607.12571) | - |
 | 2026.10 | TMT: Runtime Backdoor Detection for Vision-Language-Action Policies on Unseen Tasks | arXiv | [link](https://arxiv.org/abs/2610.09462) | [code](https://zzr42.github.io/tmt/) |
 | 2026.11 | IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents | arXiv | [link](https://arxiv.org/abs/2611.24102) | - |
+| 2026.11 | Detecting Backdoor Inputs in Vision-Language-Action Models for Robotic Systems | CoRLW'26 | [link](https://openreview.net/pdf?id=NDL57w9VOI) | - |
 
 ### Others
 | Time    | Title                                                        |  Venue   |                            Paper                             |                        Code                         |
