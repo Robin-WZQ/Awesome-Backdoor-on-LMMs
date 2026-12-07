@@ -159,6 +159,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.04 | Scaling Exposes the Trigger: Input-Level Backdoor Detection in Text-to-Image Diffusion Models via Cross-Attention Scaling | arXiv | [link](https://arxiv.org/pdf/2604.12446) | - |
 | 2026.09 | TokenScanner: Detecting Backdoors and Discovering Triggers in Text-to-Image LoRAs via Full Vocabulary Scanning | arXiv | [link](https://arxiv.org/abs/2609.31878) | - |
 | 2026.09 | Learning Normal Diffusion Dynamics for Backdoor Defense in Text-to-Image Models | arXiv | [link](https://arxiv.org/abs/2609.39548) | - |
+| 2026.12 | PNRG: Black-Box Backdoor Detection for Text-to-Image Diffusion Models via Prompt-Null Reconstruction Gap | arXiv | [link](https://arxiv.org/abs/2612.01062) | - |
 
 ### Large Vision Language Models
 
@@ -254,6 +255,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.11 | When Backdoors Can Be Switched Off: Suppression-Aware Backdoor Attacks on Vision-Language-Action Models | arXiv | [link](https://arxiv.org/abs/2611.19774) | - |
 | 2026.11 | Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1% Poisoning | arXiv | [link](https://arxiv.org/abs/2611.32304) | [code](https://github.com/vla-attack/Sparse_Poison_Strong_Hijack) |
 | 2026.11 | FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips | arXiv | [link](https://arxiv.org/abs/2611.33810) | - |
+| 2026.12 | InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems | arXiv | [link](https://arxiv.org/abs/2612.03110) | - |
 
 - GUI Agents
   
@@ -291,6 +293,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.05 | Token by Token, Compromised: Backdoor Vulnerabilities in Unified Autoregressive Models | NeurIPS'26 | [link](https://arxiv.org/abs/2605.19227) | [code](https://github.com/multimodal-ai-lab/ToBAC) |
 | 2026.06 | BadDreamer: Transferable Backdoor Attacks against Video World Models for Autonomous Driving | arXiv | [link](https://arxiv.org/abs/2606.21172) | - |
 | 2026.07 | EmoAttack: Leveraging Adaptive Prompt Optimization for Multimodal Emotion Backdoor Attacks | IPM'26 | [link](https://www.sciencedirect.com/science/article/pii/S0306457326004358) | - |
+| 2026.12 | ScaleTrojan: Uncovering Backdoor Vulnerability in Visual Autoregressive Text-to-Image Generation | arXiv | [link](https://arxiv.org/abs/2612.01780) | - |
 
 ## Other Related Awesome Repository
 
