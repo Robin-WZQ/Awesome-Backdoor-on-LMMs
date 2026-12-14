@@ -136,6 +136,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.06 | Towards Human-Imperceptible Backdoor Attacks on Text-to-Image Diffusion Models | CVPR'26 | [link](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Towards_Human-Imperceptible_Backdoor_Attacks_on_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html) | - |
 | 2026.07 | Reducing Semantic Trigger Leakage in Backdoored Text-to-Image Diffusion Models | ICME'26 | [link](https://ieeexplore.ieee.org/document/11605619) | - |
 | 2026.07 | Cross-Lingual Vulnerabilities of Text-to-Image Models: Evaluating Data Poisoning Attacks Across Ten Languages | ICPR'26 | [link](https://link.springer.com/chapter/10.1007/978-3-032-31441-3_7) | - |
+| 2026.12 | Covert Visual Data Exfiltration via Trigger Embeddings in Diffusion Models | ACCV'26 | [link](https://openaccess.thecvf.com/content/ACCV2026/papers/Yeo_Covert_Visual_Data_Exfiltration_via_Trigger_Embeddings_in_Diffusion_Models_ACCV_2026_paper.pdf) | - |
 
 
 #### Backdoor Defense
@@ -160,6 +161,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.09 | TokenScanner: Detecting Backdoors and Discovering Triggers in Text-to-Image LoRAs via Full Vocabulary Scanning | arXiv | [link](https://arxiv.org/abs/2609.31878) | - |
 | 2026.09 | Learning Normal Diffusion Dynamics for Backdoor Defense in Text-to-Image Models | arXiv | [link](https://arxiv.org/abs/2609.39548) | - |
 | 2026.12 | PNRG: Black-Box Backdoor Detection for Text-to-Image Diffusion Models via Prompt-Null Reconstruction Gap | arXiv | [link](https://arxiv.org/abs/2612.01062) | - |
+| 2026.12 | S²TA: Semantic-Structural Topology Alignment for Backdoor Detection in Text-to-Image Diffusion Models | arXiv | [link](https://arxiv.org/abs/2612.10542) | [code](https://github.com/zhangwancheng18/S2TA) |
 
 ### Large Vision Language Models
 
@@ -202,6 +204,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.09 | Unveiling Trojan Vulnerability in Multimodal Large Language Models with Chain-of-Thought Reasoning | TDSC'26 | [link](https://ieeexplore.ieee.org/document/11701518) | - |
 | 2026.10 | Under the Skin: Backdoor Infection in Multimodal Large Language Models | arXiv | [link](https://arxiv.org/abs/2610.24058) | - |
 | 2026.10 | Context-Shielded Backdoor Attack against Large Vision-Language Models | arXiv | [link](https://arxiv.org/abs/2611.01252) | - |
+| 2026.12 | BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation | arXiv | [link](https://arxiv.org/abs/2612.16247) | [code](https://github.com/SiSL-URI/BadRoute) |
 
 
 #### Backdoor Defense
@@ -225,6 +228,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.10 | Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions | arXiv | [link](https://arxiv.org/abs/2610.09941) | [code](https://github.com/womeimingzi/OrthoPurify) |
 | 2026.10 | Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models | arXiv | [link](https://arxiv.org/abs/2610.16598) | - |
 | 2026.10 | Beyond Static Cues: Unified Dynamic Detection of MLLM Backdoors via Dual-Flow Trajectory Analysis | ACM MM'26 | [link](https://arxiv.org/abs/2610.20319) | [code](https://github.com/kaoru0822-kitauji/EVO_Detect) |
+| 2026.12 | Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models | arXiv | [link](https://arxiv.org/abs/2612.13048) | [code](https://github.com/fanghaook/TCAP++) |
 
 ### VLM-based Embodied AI
 
