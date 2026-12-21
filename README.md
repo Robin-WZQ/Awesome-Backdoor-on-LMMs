@@ -162,6 +162,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.09 | Learning Normal Diffusion Dynamics for Backdoor Defense in Text-to-Image Models | arXiv | [link](https://arxiv.org/abs/2609.39548) | - |
 | 2026.12 | PNRG: Black-Box Backdoor Detection for Text-to-Image Diffusion Models via Prompt-Null Reconstruction Gap | arXiv | [link](https://arxiv.org/abs/2612.01062) | - |
 | 2026.12 | S²TA: Semantic-Structural Topology Alignment for Backdoor Detection in Text-to-Image Diffusion Models | arXiv | [link](https://arxiv.org/abs/2612.10542) | [code](https://github.com/zhangwancheng18/S2TA) |
+| 2026.12 | Complementary Internal Responses for Input-Level Backdoor Detection in Text-to-Image Diffusion Models | arXiv | [link](https://arxiv.org/abs/2612.25377) | - |
 
 ### Large Vision Language Models
 
@@ -288,6 +289,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.10 | TMT: Runtime Backdoor Detection for Vision-Language-Action Policies on Unseen Tasks | arXiv | [link](https://arxiv.org/abs/2610.09462) | [code](https://zzr42.github.io/tmt/) |
 | 2026.11 | IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents | arXiv | [link](https://arxiv.org/abs/2611.24102) | - |
 | 2026.11 | Detecting Backdoor Inputs in Vision-Language-Action Models for Robotic Systems | CoRLW'26 | [link](https://openreview.net/pdf?id=NDL57w9VOI) | - |
+| 2026.12 | One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses | arXiv | [link](https://arxiv.org/abs/2612.28459) | - |
 
 ### Others
 | Time    | Title                                                        |  Venue   |                            Paper                             |                        Code                         |
