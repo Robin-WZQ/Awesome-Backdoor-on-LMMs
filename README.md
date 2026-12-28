@@ -89,6 +89,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.11 | BAPLe++: Cross-Model Transferability and Prompt-Level Defense of Backdoors in Medical Foundation Models | arXiv | [link](https://arxiv.org/abs/2611.10764) | [code](https://github.com/Ufaqkhan/Baple-Plus-Plus) |
 | 2026.11 | GARD: Gradient-Guided Adversarial Representation Defense against Backdoors in Multimodal Contrastive Learning Models | arXiv | [link](https://arxiv.org/abs/2611.14143) | - |
 | 2026.11 | DetectViT: Test-time Backdoor Detection for Vision Transformers via Inter-Head Attention Discrepancy | arXiv | [link](https://arxiv.org/abs/2611.23770) | [code](https://github.com/siquanhuang/DetectViT) |
+| 2026.12 | Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers? | arXiv | [link](https://arxiv.org/abs/2612.30024) | - |
 
 ### Text Conditioned Diffusion Models
 
@@ -206,6 +207,7 @@ Multimodal Models: A Survey</strong></p>
 | 2026.10 | Under the Skin: Backdoor Infection in Multimodal Large Language Models | arXiv | [link](https://arxiv.org/abs/2610.24058) | - |
 | 2026.10 | Context-Shielded Backdoor Attack against Large Vision-Language Models | arXiv | [link](https://arxiv.org/abs/2611.01252) | - |
 | 2026.12 | BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation | arXiv | [link](https://arxiv.org/abs/2612.16247) | [code](https://github.com/SiSL-URI/BadRoute) |
+| 2026.12 | When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs | ICLR'27 | [link](https://arxiv.org/abs/2612.34403) | - |
 
 
 #### Backdoor Defense
